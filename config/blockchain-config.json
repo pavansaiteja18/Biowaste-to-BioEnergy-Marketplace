@@ -1,0 +1,28 @@
+{
+    "network": {
+        "apiPort": 3001,
+        "p2pPort": 5001,
+        "peers": [],
+        "host": "0.0.0.0" 
+    },
+    "blockchain": {
+        "difficulty": 4,
+        "miningReward": 10,
+        "blockTime": 10000,  
+        "genesisBlock": {
+            "index": 0,
+            "timestamp": 1630000000000,
+            "transactions": [],
+            "previousHash": "0",
+            "nonce": 0,
+            "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+        }
+    },
+    "supplyChain": {
+        "requiredFields": ["productId", "batchNumber", "origin"],
+        "optionalFields": ["temperature", "humidity", "qualityScore"], 
+        "validTemperatureRange": [-50, 100],
+        "validHumidityRange": [0, 100],
+        "maxHistoryLength": 100  
+    }
+}
